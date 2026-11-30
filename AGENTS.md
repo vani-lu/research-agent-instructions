@@ -64,7 +64,9 @@ Run a Python script with:
 
 ## Notebook execution
 
-Do not try to run notebooks automatically. Ask the user to run them.
+Execute notebooks in place using `uv run --no-project`:
+
+`uv run --no-project jupyter nbconvert --to notebook --execute --inplace <notebook.ipynb>`
 
 ## Notebook output policy
 
